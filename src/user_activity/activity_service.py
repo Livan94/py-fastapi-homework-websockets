@@ -97,4 +97,3 @@ class UserActivityService(UserActivityServiceInterface):
                     disconnected_at=datetime.now(timezone.utc),
                 )
             )
-
